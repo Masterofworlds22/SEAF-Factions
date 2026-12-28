@@ -1,0 +1,24 @@
+{
+  "name": "SEAF Factions",
+  "packageId": "mow.seaffactions",
+  "version": "0.3.0",
+  "channel": "RC1",
+  "rimworld": "1.7.5041 rev1065",
+  "lite": {
+    "packageId": "mow.seafweapons.lite",
+    "version": "0.14.0"
+  },
+  "sdk": "6.0.202",
+  "references": {
+    "0Harmony.dll": "14f05294c3d35ea3e45b15e73de5ada2e5ffe61c6a867dcefd07dadcea517981",
+    "Assembly-CSharp.dll": "031463bb992f011de23fa06302181735c4b80b3546c683d33ada090d3bae28ab",
+    "CombatExtended.dll": "7c2b02aaadba7b26ff6020a0ae2eee6e3d12d58dc8815625f91ccce8f4f2eb46",
+    "SEAFHD2.CE.dll": "1371348b0c9a5b19b75249d7ca0c9704c6d8b48c4d6e42ca0dea9a6c4476f102",
+    "SEAFHD2.Core.dll": "a37cde9a4791ca6b6b993a09c08a7afe7ddf124e2808f64a874d37d2deb53519",
+    "UnityStubs.dll": "0c2925458e3b1a0cda32c91e1a90113339bf463709bd14e1299eddc83c65de05"
+  },
+  "assemblies": {
+    "Vanilla": "3216e18cff76676f292d58f9f2e490c3918f65a0abd868d6eab1a1c5c17c0827",
+    "CE": "bfb54309b327e6139aab946750dbe51f2e11cc0c8643bf9c6eec69a8511ba38a"
+  }
+}

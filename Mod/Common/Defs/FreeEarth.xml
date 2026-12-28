@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>SEAFHD2_FreeEarth</defName>
+    <label>Free Earth rebels</label>
+    <fixedName>Free Earth Coalition</fixedName>
+    <factionIconPath>World/WorldObjects/Expanding/SEAFHD2_FreeEarth</factionIconPath>
+    <description>When the Ministry of Truth announced a unanimous vote to close the frontier clinics, the colonists of Last Light asked to see the ballots. Their garrison opened the armory instead.\n\nSuper Earth calls them traitors. The Free Earth Coalition calls them its first elected council. Defectors and independent settlements now hold the seized depots and trade captured SEAF equipment with anyone willing to deal.\n\nThe Coalition is at war with the Super Earth Armed Forces. Your colony can trade with either side until relations turn hostile.</description>
+    <pawnSingular>Free Earth partisan</pawnSingular>
+    <pawnsPlural>Free Earth partisans</pawnsPlural>
+    <leaderTitle>elected speaker</leaderTitle>
+    <settlementNameMaker>SEAFHD2_NamerFreeEarth</settlementNameMaker>
+    <colorSpectrum>
+      <li>(0.96, 0.27, 0.16)</li>
+      <li>(1.00, 0.55, 0.19)</li>
+    </colorSpectrum>
+    <requiredCountAtGameStart>1</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>1</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>16</configurationListOrderPriority>
+    <caravanTraderKinds Inherit="False">
+      <li>SEAFHD2_FreeEarthCaravan</li>
+    </caravanTraderKinds>
+    <baseTraderKinds Inherit="False">
+      <li>SEAFHD2_FreeEarthSettlement</li>
+    </baseTraderKinds>
+    <!-- Inherit the normal outlander population, including optional Biotech xenotypes. -->
+    <fixedIdeo MayRequire="Ludeon.RimWorld.Ideology">true</fixedIdeo>
+    <ideoName MayRequire="Ludeon.RimWorld.Ideology">Free Assembly</ideoName>
+    <ideoDescription MayRequire="Ludeon.RimWorld.Ideology">Our first assembly took place in a confiscated voting booth. Everyone spoke out of turn, six motions failed, and nobody was arrested. We have celebrated that day ever since.\n\nEvery person may speak, vote, and live by their own convictions. Even the speaker can be voted out.</ideoDescription>
+    <styles>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Techist</li>
+    </styles>
+    <forcedMemes>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Structure_Ideological</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Individualist</li>
+    </forcedMemes>
+    <requiredPreceptsOnly MayRequire="Ludeon.RimWorld.Ideology">true</requiredPreceptsOnly>
+  </FactionDef>
+  <RulePackDef>
+    <defName>SEAFHD2_NamerFreeEarth</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->[rebelFounding] Haven</li>
+        <li>r_name->[rebelFounding] Crossing</li>
+        <li>r_name->[rebelFounding] Commune</li>
+        <li>r_name->[rebelFounding] Landing</li>
+        <li>r_name->[rebelFounding] Hold</li>
+        <li>r_name->Port [rebelFounding]</li>
+        <li>r_name->New [rebelFounding]</li>
+        <li>rebelFounding->Last Light</li>
+        <li>rebelFounding->Open Sky</li>
+        <li>rebelFounding->Daybreak</li>
+        <li>rebelFounding->Freehold</li>
+        <li>rebelFounding->Red River</li>
+        <li>rebelFounding->Breakwater</li>
+        <li>rebelFounding->Second Dawn</li>
+        <li>rebelFounding->Accord</li>
+        <li>rebelFounding->Dissent</li>
+        <li>rebelFounding->Charter</li>
+        <li>rebelFounding->Common Ground</li>
+        <li>rebelFounding->Refuge</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+</Defs>

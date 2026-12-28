@@ -1,0 +1,229 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <TraderKindDef Name="SEAFHD2_QuartermasterBase" Abstract="True">
+    <stockGenerators>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Silver</thingDef>
+        <countRange>950~1550</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Steel</thingDef>
+        <countRange>120~220</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>WoodLog</thingDef>
+        <countRange>75~135</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Plasteel</thingDef>
+        <countRange>20~45</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Cloth</thingDef>
+        <countRange>40~80</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>ComponentIndustrial</thingDef>
+        <countRange>15~30</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>ComponentSpacer</thingDef>
+        <countRange>1~4</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Chemfuel</thingDef>
+        <countRange>40~85</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>MedicineIndustrial</thingDef>
+        <countRange>8~16</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>MealSurvivalPack</thingDef>
+        <countRange>8~18</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Apparel_FlakVest</thingDef>
+        <countRange>1~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Apparel_AdvancedHelmet</thingDef>
+        <countRange>1~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Apparel_FlakJacket</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Apparel_FlakPants</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Apparel_ArmorRecon</thingDef>
+        <countRange>-5~1</countRange>
+      </li>
+      <li Class="StockGenerator_BuyExpensiveSimple" />
+      <li Class="StockGenerator_BuyTradeTag">
+        <tag>Art</tag>
+      </li>
+      <li Class="StockGenerator_BuyTradeTag">
+        <tag>Armor</tag>
+      </li>
+      <li Class="StockGenerator_BuyTradeTag">
+        <tag>HiTechArmor</tag>
+      </li>
+      <li Class="SEAFHD2.Factions.StockGenerator_Quartermaster">
+        <field>
+          <li>SEAFHD2_Weapon_AR_23_Gun</li>
+          <li>SEAFHD2_Weapon_R_63_Gun</li>
+          <li>SEAFHD2_Weapon_SMG_37_Gun</li>
+          <li>SEAFHD2_Weapon_SG_8_Gun</li>
+          <li>SEAFHD2_Weapon_P_2_Gun</li>
+          <li>SEAFHD2_Weapon_P_19_Gun</li>
+          <li>SEAFHD2_Weapon_P_4_Gun</li>
+        </field>
+        <advanced>
+          <li>SEAFHD2_Weapon_AR_23P_Gun</li>
+          <li>SEAFHD2_Weapon_R_63CS_Gun</li>
+          <li>SEAFHD2_Weapon_SG_225_Gun</li>
+          <li>SEAFHD2_Weapon_SG_8S_Gun</li>
+          <li>SEAFHD2_Weapon_SG_225SP_Gun</li>
+          <li>SEAFHD2_Weapon_JAR_5_Gun</li>
+          <li>SEAFHD2_Weapon_LAS_5_Gun</li>
+          <li>SEAFHD2_Weapon_LAS_7_Gun</li>
+          <li>SEAFHD2_Weapon_LAS_13_Gun</li>
+          <li>SEAFHD2_Weapon_LAS_16_Gun</li>
+          <li>SEAFHD2_Weapon_PLAS_1_Gun</li>
+        </advanced>
+        <grenades>
+          <li>SEAFHD2_Grenade_G_12_Thrown</li>
+          <li>SEAFHD2_Grenade_G_6_Thrown</li>
+          <li>SEAFHD2_Grenade_G_16_Thrown</li>
+          <li>SEAFHD2_Grenade_G_3_Thrown</li>
+          <li>SEAFHD2_Grenade_G_10_Thrown</li>
+          <li>SEAFHD2_Grenade_G_23_Thrown</li>
+        </grenades>
+        <specialty>
+          <li>SEAFHD2_Weapon_AR_23C_Gun</li>
+          <li>SEAFHD2_Weapon_SG_225IE_Gun</li>
+          <li>SEAFHD2_Weapon_SG_8P_Gun</li>
+          <li>SEAFHD2_Weapon_ARC_12_Gun</li>
+          <li>SEAFHD2_Weapon_MA5C_Gun</li>
+          <li>SEAFHD2_Weapon_M6C_SOCOM_Gun</li>
+          <li>SEAFHD2_Weapon_M90A_Gun</li>
+          <li>SEAFHD2_Weapon_M7S_Gun</li>
+        </specialty>
+        <support>
+          <li>SEAFHD2_Weapon_MG_43_Gun</li>
+          <li>SEAFHD2_Weapon_GR_8_Gun</li>
+          <li>SEAFHD2_Weapon_EAT_17_Gun</li>
+          <li>SEAFHD2_Weapon_AC_8_Gun</li>
+          <li>SEAFHD2_Weapon_APW_1_Gun</li>
+          <li>SEAFHD2_Weapon_LAS_98_Gun</li>
+          <li>SEAFHD2_Weapon_LAS_99_Gun</li>
+          <li>SEAFHD2_Weapon_GL_21_Gun</li>
+          <li>SEAFHD2_Weapon_MG_206_Gun</li>
+          <li>SEAFHD2_Weapon_FLAM_40_Gun</li>
+          <li>SEAFHD2_Weapon_ARC_3_Gun</li>
+          <li>SEAFHD2_Weapon_M_105_Gun</li>
+          <li>SEAFHD2_Weapon_MLS_4X_Gun</li>
+          <li>SEAFHD2_Melee_CQC_1_Def</li>
+        </support>
+      </li>
+    </stockGenerators>
+  </TraderKindDef>
+  <TraderKindDef ParentName="SEAFHD2_QuartermasterBase">
+    <defName>SEAFHD2_SEAFCaravan</defName>
+    <label>SEAF quartermaster</label>
+    <stockGenerators>
+      <li Class="SEAFHD2.Factions.StockGenerator_Outfitter">
+        <owner>SEAFHD2_SEAF</owner>
+        <uniform>SEAFHD2_Apparel_SEAF_Infantry</uniform>
+        <helmets>
+          <li>SEAFHD2_Apparel_SEAF_InfantryHelmetOpen</li>
+          <li>SEAFHD2_Apparel_SEAF_InfantryHelmetDisplay</li>
+          <li>SEAFHD2_Apparel_SEAF_InfantryHelmetVisor</li>
+          <li>SEAFHD2_Apparel_SEAF_InfantryHelmet</li>
+        </helmets>
+        <civilian>
+          <li>SEAFHD2_Apparel_SEAF_Civilian</li>
+          <li>SEAFHD2_Apparel_SEAF_CivilianMerchant</li>
+          <li>SEAFHD2_Apparel_SEAF_CivilianTechnician</li>
+          <li>SEAFHD2_Apparel_SEAF_CivilianMedic</li>
+          <li>SEAFHD2_Apparel_SEAF_CivilianScientist</li>
+        </civilian>
+        <radioPack>SEAFHD2_Apparel_SEAF_RadioPack</radioPack>
+        <lightUniform>SEAFHD2_Apparel_SEAF_Light</lightUniform>
+        <heavyUniform>SEAFHD2_Apparel_SEAF_Heavy</heavyUniform>
+        <heavyHelmet>SEAFHD2_Apparel_SEAF_HeavyHelmet</heavyHelmet>
+      </li>
+    </stockGenerators>
+  </TraderKindDef>
+  <TraderKindDef ParentName="SEAFHD2_QuartermasterBase">
+    <defName>SEAFHD2_SEAFSettlement</defName>
+    <label>SEAF supply depot</label>
+    <stockGenerators>
+      <li Class="SEAFHD2.Factions.StockGenerator_Outfitter">
+        <owner>SEAFHD2_SEAF</owner>
+        <uniform>SEAFHD2_Apparel_SEAF_Infantry</uniform>
+        <helmets>
+          <li>SEAFHD2_Apparel_SEAF_InfantryHelmetOpen</li>
+          <li>SEAFHD2_Apparel_SEAF_InfantryHelmetDisplay</li>
+          <li>SEAFHD2_Apparel_SEAF_InfantryHelmetVisor</li>
+          <li>SEAFHD2_Apparel_SEAF_InfantryHelmet</li>
+        </helmets>
+        <civilian>
+          <li>SEAFHD2_Apparel_SEAF_Civilian</li>
+          <li>SEAFHD2_Apparel_SEAF_CivilianMerchant</li>
+          <li>SEAFHD2_Apparel_SEAF_CivilianTechnician</li>
+          <li>SEAFHD2_Apparel_SEAF_CivilianMedic</li>
+          <li>SEAFHD2_Apparel_SEAF_CivilianScientist</li>
+        </civilian>
+        <radioPack>SEAFHD2_Apparel_SEAF_RadioPack</radioPack>
+        <lightUniform>SEAFHD2_Apparel_SEAF_Light</lightUniform>
+        <heavyUniform>SEAFHD2_Apparel_SEAF_Heavy</heavyUniform>
+        <heavyHelmet>SEAFHD2_Apparel_SEAF_HeavyHelmet</heavyHelmet>
+      </li>
+    </stockGenerators>
+  </TraderKindDef>
+  <TraderKindDef ParentName="SEAFHD2_QuartermasterBase">
+    <defName>SEAFHD2_FreeEarthCaravan</defName>
+    <label>Free Earth arms convoy</label>
+    <stockGenerators>
+      <li Class="SEAFHD2.Factions.StockGenerator_Outfitter">
+        <owner>SEAFHD2_FreeEarth</owner>
+        <uniform>SEAFHD2_Apparel_FreeEarth_Infantry</uniform>
+        <helmets>
+          <li>SEAFHD2_Apparel_FreeEarth_InfantryHelmetOpen</li>
+          <li>SEAFHD2_Apparel_FreeEarth_InfantryHelmetDisplay</li>
+          <li>SEAFHD2_Apparel_FreeEarth_InfantryHelmetVisor</li>
+          <li>SEAFHD2_Apparel_FreeEarth_InfantryHelmet</li>
+        </helmets>
+        <radioPack>SEAFHD2_Apparel_FreeEarth_RadioPack</radioPack>
+        <lightUniform>SEAFHD2_Apparel_FreeEarth_Light</lightUniform>
+        <heavyUniform>SEAFHD2_Apparel_FreeEarth_Heavy</heavyUniform>
+        <heavyHelmet>SEAFHD2_Apparel_FreeEarth_HeavyHelmet</heavyHelmet>
+      </li>
+    </stockGenerators>
+  </TraderKindDef>
+  <TraderKindDef ParentName="SEAFHD2_QuartermasterBase">
+    <defName>SEAFHD2_FreeEarthSettlement</defName>
+    <label>Free Earth captured depot</label>
+    <stockGenerators>
+      <li Class="SEAFHD2.Factions.StockGenerator_Outfitter">
+        <owner>SEAFHD2_FreeEarth</owner>
+        <uniform>SEAFHD2_Apparel_FreeEarth_Infantry</uniform>
+        <helmets>
+          <li>SEAFHD2_Apparel_FreeEarth_InfantryHelmetOpen</li>
+          <li>SEAFHD2_Apparel_FreeEarth_InfantryHelmetDisplay</li>
+          <li>SEAFHD2_Apparel_FreeEarth_InfantryHelmetVisor</li>
+          <li>SEAFHD2_Apparel_FreeEarth_InfantryHelmet</li>
+        </helmets>
+        <radioPack>SEAFHD2_Apparel_FreeEarth_RadioPack</radioPack>
+        <lightUniform>SEAFHD2_Apparel_FreeEarth_Light</lightUniform>
+        <heavyUniform>SEAFHD2_Apparel_FreeEarth_Heavy</heavyUniform>
+        <heavyHelmet>SEAFHD2_Apparel_FreeEarth_HeavyHelmet</heavyHelmet>
+      </li>
+    </stockGenerators>
+  </TraderKindDef>
+</Defs>

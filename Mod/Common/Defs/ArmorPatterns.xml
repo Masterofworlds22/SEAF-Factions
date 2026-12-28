@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <SEAFHD2.Factions.ArmorPatternDef>
+    <defName>SEAFHD2_ArmorPattern_SEAF</defName>
+    <lightUniform>SEAFHD2_Apparel_SEAF_Light</lightUniform>
+    <heavyUniform>SEAFHD2_Apparel_SEAF_Heavy</heavyUniform>
+    <heavyHelmet>SEAFHD2_Apparel_SEAF_HeavyHelmet</heavyHelmet>
+    <cycle>LHIILIIILIIHLIIILIII</cycle>
+    <early>IILIILIILIILIILIILIL</early>
+    <middle>HIILIILIILIIILIILIIL</middle>
+  </SEAFHD2.Factions.ArmorPatternDef>
+  <SEAFHD2.Factions.ArmorPatternDef>
+    <defName>SEAFHD2_ArmorPattern_FreeEarth</defName>
+    <lightUniform>SEAFHD2_Apparel_FreeEarth_Light</lightUniform>
+    <heavyUniform>SEAFHD2_Apparel_FreeEarth_Heavy</heavyUniform>
+    <heavyHelmet>SEAFHD2_Apparel_FreeEarth_HeavyHelmet</heavyHelmet>
+    <cycle>LILIHLILIILILIILILII</cycle>
+    <early>IL</early>
+    <middle>HILILILIILILILIILILILIILILILIILILILIILILILIILILILIHLILILIILILILIILILILIILILILIILILILIILILILIILILILIL</middle>
+  </SEAFHD2.Factions.ArmorPatternDef>
+</Defs>

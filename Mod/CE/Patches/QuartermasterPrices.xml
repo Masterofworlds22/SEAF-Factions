@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Per-item silver values for Lite supplies without bills. Keep all existing
+       recipe-derived values, native CE definitions and merchant restrictions. -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName='SEAFHD2_Ammo_8x60_FMJ' or defName='SEAFHD2_Ammo_8x60_HP']/statBases</xpath>
+    <value><MarketValue>0.35</MarketValue></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName='SEAFHD2_Ammo_8x60_AP' or defName='SEAFHD2_Ammo_8x60_HVFMJ' or defName='SEAFHD2_Ammo_8x60_Subsonic' or defName='SEAFHD2_Ammo_8x60_FMJI' or defName='SEAFHD2_Ammo_FLAM_40_Fuel']/statBases</xpath>
+    <value><MarketValue>0.5</MarketValue></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName='SEAFHD2_Ammo_8x60_API']/statBases</xpath>
+    <value><MarketValue>0.65</MarketValue></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName='SEAFHD2_Ammo_12_5x100_FMJ' or defName='SEAFHD2_Ammo_12_5x100_HP']/statBases</xpath>
+    <value><MarketValue>1.2</MarketValue></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName='SEAFHD2_Ammo_12_5x100_AP' or defName='SEAFHD2_Ammo_12_5x100_FMJI']/statBases</xpath>
+    <value><MarketValue>1.6</MarketValue></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName='SEAFHD2_Ammo_12_5x100_API']/statBases</xpath>
+    <value><MarketValue>2.0</MarketValue></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName='SEAFHD2_Ammo_20mm_autocannon_AP' or defName='SEAFHD2_Ammo_40mm_heat_Smoke']/statBases</xpath>
+    <value><MarketValue>5</MarketValue></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName='SEAFHD2_Ammo_20mm_autocannon_AP_I' or defName='SEAFHD2_Ammo_20mm_autocannon_AP_HE' or defName='SEAFHD2_Ammo_40mm_heat_HE' or defName='SEAFHD2_Ammo_40mm_HEAT']/statBases</xpath>
+    <value><MarketValue>7</MarketValue></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName='SEAFHD2_Ammo_20mm_autocannon_Flak' or defName='SEAFHD2_Ammo_20mm_autocannon_Sabot' or defName='SEAFHD2_Ammo_40mm_heat_Arc' or defName='SEAFHD2_Ammo_40mm_heat_EMP' or defName='SEAFHD2_Ammo_40mm_heat_TFuzed']/statBases</xpath>
+    <value><MarketValue>9</MarketValue></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName='SEAFHD2_Ammo_85mm_recoilless_CAN' or defName='SEAFHD2_Ammo_85mm_recoilless_Smoke' or defName='SEAFHD2_Ammo_85mm_recoilless_Frag' or defName='SEAFHD2_Ammo_85mm_recoilless_HE']/statBases</xpath>
+    <value><MarketValue>35</MarketValue></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName='SEAFHD2_Ammo_85mm_recoilless_HEAT' or defName='SEAFHD2_Ammo_85mm_recoilless_HEDP' or defName='SEAFHD2_Ammo_85mm_recoilless_Incendiary']/statBases</xpath>
+    <value><MarketValue>45</MarketValue></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName='SEAFHD2_Ammo_85mm_recoilless_EMP' or defName='SEAFHD2_Ammo_85mm_recoilless_TFuzed' or defName='SEAFHD2_Ammo_85mm_recoilless_Thermobaric']/statBases</xpath>
+    <value><MarketValue>55</MarketValue></value>
+  </Operation>
+</Patch>

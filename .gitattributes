@@ -1,0 +1,4 @@
+* text=auto eol=lf
+# Keep the exact compiler inputs and shipped XML across Git configurations.
+*.cs -text whitespace=cr-at-eol
+*.xml -text whitespace=cr-at-eol

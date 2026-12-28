@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ResearchProjectDef>
+    <defName>SEAFHD2_CivilianClothing</defName>
+    <label>SEAF civilian clothing</label>
+    <description>Tailor civilian uniforms for citizens, merchants, technicians, medics and scientists. The colors identify occupations.</description>
+    <baseCost>300</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>Main</tab>
+    <researchViewX>1</researchViewX>
+    <researchViewY>5.6</researchViewY>
+    <prerequisites>
+      <li>ComplexClothing</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>SEAFHD2_SEAFInfantryArmor</defName>
+    <label>SEAF infantry armor</label>
+    <description>Make SEAF light field uniforms, infantry uniforms, heavy infantry armor, four standard helmet styles, a heavy helmet and radio packs.</description>
+    <baseCost>500</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>Main</tab>
+    <researchViewX>7</researchViewX>
+    <researchViewY>5.5</researchViewY>
+    <prerequisites>
+      <li>FlakArmor</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>SEAFHD2_FreeEarthFieldArmor</defName>
+    <label>Free Earth field armor</label>
+    <description>Refurbish Free Earth light field uniforms, infantry uniforms, heavy infantry armor, four standard helmet styles, a heavy helmet and radio packs. Repaired gear costs fewer materials and wears out faster.</description>
+    <baseCost>500</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>Main</tab>
+    <researchViewX>7</researchViewX>
+    <researchViewY>6.2</researchViewY>
+    <prerequisites>
+      <li>FlakArmor</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ThingDef ParentName="UnfinishedBase">
+    <defName>SEAFHD2_UnfinishedUniform</defName>
+    <label>unfinished civilian uniform</label>
+    <description>A partly sewn civilian uniform.</description>
+    <graphicData>
+      <texPath>Things/Item/Unfinished/UnfinishedApparel</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stuffCategories Inherit="false" />
+  </ThingDef>
+</Defs>

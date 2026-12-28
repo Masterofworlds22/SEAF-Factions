@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Keep Core's settlement defenders, traders, pack animals and caravan guards.
+       Replace both stock lists so a SEAF supply run never rolls a generic caravan. -->
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>SEAFHD2_SEAF</defName>
+    <label>Super Earth Armed Forces</label>
+    <fixedName>Super Earth Armed Forces</fixedName>
+    <factionIconPath>World/WorldObjects/Expanding/SEAFHD2_SuperEarth</factionIconPath>
+    <description>The Super Earth Armed Forces maintain a chain of supply depots on the rim. Their quartermasters trade building materials, components, field supplies, armor and SEAF equipment with independent settlements. Standard issue is plentiful. Support equipment is released when the paperwork clears.\n\nEach purchase includes a complimentary ballot. For your convenience, it has already been counted.</description>
+    <pawnSingular>SEAF trooper</pawnSingular>
+    <pawnsPlural>SEAF troopers</pawnsPlural>
+    <leaderTitle>sector marshal</leaderTitle>
+    <settlementNameMaker>SEAFHD2_NamerDepot</settlementNameMaker>
+    <colorSpectrum>
+      <li>(0.12, 0.46, 0.90)</li>
+      <li>(0.25, 0.70, 1.00)</li>
+    </colorSpectrum>
+    <requiredCountAtGameStart>1</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>1</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>15</configurationListOrderPriority>
+    <caravanTraderKinds Inherit="False">
+      <li>SEAFHD2_SEAFCaravan</li>
+    </caravanTraderKinds>
+    <baseTraderKinds Inherit="False">
+      <li>SEAFHD2_SEAFSettlement</li>
+    </baseTraderKinds>
+
+    <!-- An empty XenotypeSet leaves the whole probability to baseliners. -->
+    <xenotypeSet Inherit="False">
+      <xenotypeChances />
+    </xenotypeSet>
+    <fixedIdeo MayRequire="Ludeon.RimWorld.Ideology">true</fixedIdeo>
+    <ideoName MayRequire="Ludeon.RimWorld.Ideology">Managed Democracy</ideoName>
+    <ideoDescription MayRequire="Ludeon.RimWorld.Ideology">Every citizen of Super Earth has a voice. The Ministry of Truth has the equipment to tell us exactly what it said.\n\nHumanity alone holds the franchise. Alien life has yet to pass the citizenship exam, and the Ministry has yet to authorize a translation. Citizens who question the result may volunteer for compulsory civic instruction.</ideoDescription>
+    <styles>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Techist</li>
+    </styles>
+    <forcedMemes>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Structure_Ideological</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Loyalist</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Collectivist</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">HumanPrimacy</li>
+    </forcedMemes>
+    <requiredPreceptsOnly MayRequire="Ludeon.RimWorld.Ideology">true</requiredPreceptsOnly>
+  </FactionDef>
+
+  <RulePackDef>
+    <defName>SEAFHD2_NamerDepot</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Fort [seafVirtue]</li>
+        <li>r_name->Camp [seafVirtue]</li>
+        <li>r_name->[seafVirtue] Depot</li>
+        <li>r_name->[seafVirtue] Station</li>
+        <li>r_name->[seafVirtue] Point</li>
+        <li>r_name->Port [seafVirtue]</li>
+        <li>r_name->New [seafVirtue]</li>
+        <li>seafVirtue->Liberty</li>
+        <li>seafVirtue->Unity</li>
+        <li>seafVirtue->Prosperity</li>
+        <li>seafVirtue->Freedom</li>
+        <li>seafVirtue->Victory</li>
+        <li>seafVirtue->Opportunity</li>
+        <li>seafVirtue->Resolve</li>
+        <li>seafVirtue->Loyalty</li>
+        <li>seafVirtue->Consensus</li>
+        <li>seafVirtue->Unanimity</li>
+        <li>seafVirtue->Compliance</li>
+        <li>seafVirtue->Oversight</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+</Defs>
