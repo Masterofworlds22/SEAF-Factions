@@ -98,8 +98,9 @@ def check_sources(info, package):
         if about.findtext(tag) != info[key]:
             raise ValueError(f"{tag} differs between About.xml and build-info.json")
     bootstrap = (ROOT / "Source/Shared/Bootstrap.cs").read_text(encoding="utf-8-sig")
-    if f'AssemblyVersion("{info["version"]}.0")' not in bootstrap:
-        raise ValueError("Assembly version differs from modVersion")
+    # Art-only updates change modVersion while retaining the verified runtime.
+    if f'AssemblyVersion("{info["assemblyVersion"]}")' not in bootstrap:
+        raise ValueError("Assembly version differs from build-info.json")
     xml = {p.relative_to(MOD) for p in MOD.rglob("*.xml")}
     if package and xml != {p.relative_to(package) for p in package.rglob("*.xml")}:
         raise ValueError("XML file list differs from the supplied package")
@@ -108,6 +109,15 @@ def check_sources(info, package):
         if package and (MOD / rel).read_bytes() != (package / rel).read_bytes():
             raise ValueError(f"Package XML differs: {rel}")
     print(f'{info["name"]} {info["version"]} {info["channel"]} | {len(xml)} XML files', flush=True)
+
+
+def check_payload(package, info):
+    files = {p.relative_to(package).as_posix(): sha256(p)
+             for p in package.rglob("*") if p.is_file()}
+    encoded = json.dumps(files, sort_keys=True, separators=(",", ":")).encode()
+    if hashlib.sha256(encoded).hexdigest() != info["payload"]:
+        raise ValueError("Package contents differ from the recorded distribution")
+    print(f"All {len(files)} packaged files match the recorded distribution.", flush=True)
 
 
 def compile_backend(backend, csc, info, args, temp):
@@ -143,6 +153,8 @@ def main():
     args = parser.parse_args()
     info = json.loads((ROOT / "build-info.json").read_text(encoding="utf-8"))
     check_sources(info, args.compare)
+    if args.verify and args.compare:
+        check_payload(args.compare, info)
     csc = compiler(info["sdk"], args.verify)
     backends = {"both": ("Vanilla", "CE"), "ce": ("CE",), "vanilla": ("Vanilla",)}
     with tempfile.TemporaryDirectory(prefix="seaf-factions-") as work:

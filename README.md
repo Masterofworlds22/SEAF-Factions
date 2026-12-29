@@ -2,7 +2,9 @@
 
 [SEAF Factions](https://github.com/Masterofworlds22/SEAF-Factions) by **Masterofworlds22** brings the Super Earth Armed Forces and the Free Earth Coalition to RimWorld 1.7. The factions are enemies of each other. Both start neutral toward your colony, so you can trade with either side or choose an ally.
 
-**0.3.0 RC1** · Package ID `mow.seaffactions` · [Version history](CHANGELOG.md)
+**0.3.1** · Package ID `mow.seaffactions` · [Version history](CHANGELOG.md)
+
+This art update revises both factions’ radio and command packs. It keeps the 0.3.0.0 gameplay assemblies and the existing equipment rules.
 
 ## Trade and equipment
 
@@ -50,7 +52,7 @@ python build.py --verify
 python build.py --verify --compare "/path/to/SEAFFactions"
 ```
 
-`--verify` checks the SDK version, the recorded reference hashes for the selected backend and the resulting SHA-256 hashes in [build-info.json](build-info.json). `--compare` checks the XML inventory, XML bytes and selected DLL bytes against the supplied package. These checks do not exercise gameplay or validate the omitted artwork.
+`--verify` checks the SDK version, the recorded reference hashes for the selected backend and the resulting SHA-256 hashes in [build-info.json](build-info.json). `--compare` checks the XML inventory, XML bytes and selected DLL bytes against the supplied package. Together they also verify the complete unpacked distribution, including artwork and notices. Use a clean extraction for that comparison. Extra files, including local Workshop metadata, change the result. These checks do not run the game.
 
 ## Source layout
 

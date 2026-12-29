@@ -1,5 +1,12 @@
 # Version history
 
+## 0.3.1
+
+- Redrew the worn radio and command packs for SEAF and Free Earth. All four packs have heavier outlines. Both radios have raised antenna sockets.
+- Kept the command markings visible in profile. SEAF uses gold chevrons and Free Earth uses a star. Both radios retain their horizontal stripe and cyan indicator from either side.
+- Retained the existing inventory icons, equipment rules, carry bonuses and both 0.3.0.0 assemblies. The package now includes the attribution license and third-party notices.
+- Recorded the assembly version separately from the mod version. A strict build comparison now checks every file in the unpacked distribution, including the separately supplied artwork.
+
 ## 0.3.0 RC1
 
 - Use **SEAF Factions** and `mow.seaffactions` for the two-faction package. Preserve the gameplay DefNames and existing Harmony patch owner.
