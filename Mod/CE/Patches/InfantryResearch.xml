@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- CE_SimpleNV occupies (7, 5.5). Use the next row below Free Earth armor (7, 6.2). -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="SEAFHD2_SEAFInfantryArmor"]/researchViewY</xpath>
+    <value>
+      <researchViewY>6.9</researchViewY>
+    </value>
+  </Operation>
+</Patch>

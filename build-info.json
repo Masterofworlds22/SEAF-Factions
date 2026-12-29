@@ -1,10 +1,10 @@
 {
   "name": "SEAF Factions",
   "packageId": "mow.seaffactions",
-  "version": "0.3.1",
-  "channel": "asset patch",
+  "version": "0.3.2",
+  "channel": "compatibility hotfix",
   "assemblyVersion": "0.3.0.0",
-  "payload": "227df25de70e8fa67f3f7beb3b3d4621175ec0148e24a1acf99aa1534ee2e668",
+  "payload": "c8c5481dff2ca428b3115004d4a77aa2a95d060b2f07a84748034ac3f36cb48a",
   "rimworld": "1.7.5041 rev1065",
   "lite": {
     "packageId": "mow.seafweapons.lite",

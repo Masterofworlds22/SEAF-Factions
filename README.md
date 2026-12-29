@@ -2,9 +2,9 @@
 
 [SEAF Factions](https://github.com/Masterofworlds22/SEAF-Factions) by **Masterofworlds22** brings the Super Earth Armed Forces and the Free Earth Coalition to RimWorld 1.7. The factions are enemies of each other. Both start neutral toward your colony, so you can trade with either side or choose an ally.
 
-**0.3.1** · Package ID `mow.seaffactions` · [Version history](CHANGELOG.md)
+**0.3.2** · Package ID `mow.seaffactions` · [Version history](CHANGELOG.md)
 
-This art update revises both factions’ radio and command packs. It keeps the 0.3.0.0 gameplay assemblies and the existing equipment rules.
+With Combat Extended, look for SEAF infantry armor below Free Earth field armor on the Main research tab. Both still require Flak Armor. The Vanilla research layout is unchanged.
 
 ## Trade and equipment
 
