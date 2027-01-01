@@ -61,8 +61,12 @@ python build.py --verify --compare "/path/to/SEAFFactions"
 - [Mod](Mod) contains the shipped metadata, definitions, conditional load folders and patches.
 - [build.py](build.py) preserves the release compiler input order. The checked-in bootstrap carries the assembly version materialized by the original release process. Its legacy Harmony patch owner is independent of the package ID.
 
+Include the current root `LICENSE` and `THIRD_PARTY_NOTICES.md` in the mod folder when packaging this build.
+
 ## License and credits
 
-The [SEAF Factions Attribution License 1.0](LICENSE) permits modification, forks, maintenance, reuse and redistribution of the original work. Preserve the copyright notice and license. When publicly redistributing substantial portions, visibly credit Masterofworlds22 and link to [SEAF Factions](https://github.com/Masterofworlds22/SEAF-Factions). See [third-party notices](THIRD_PARTY_NOTICES.md) for separate rights and distribution terms.
+[SEAF Factions](https://github.com/Masterofworlds22/SEAF-Factions) by **Masterofworlds22** uses [CC BY-NC-ND 4.0 with additional permissions](LICENSE) for the original material covered by the license. You can share it unchanged for noncommercial purposes with credit and the required notices.
+
+You can publish free translations, compatibility patches and original add-ons that require this mod. Freely accessible monetized gameplay videos, livestreams and voluntary tips are welcome. Paid copies, paywalls and paid early access are outside these permissions. See [third-party notices](THIRD_PARTY_NOTICES.md) for separate rights and credits.
 
 > Portions of the materials used to create this content/mod are trademarks and/or copyrighted works of Ludeon Studios Inc. All rights reserved by Ludeon. This content/mod is not official and is not endorsed by Ludeon.

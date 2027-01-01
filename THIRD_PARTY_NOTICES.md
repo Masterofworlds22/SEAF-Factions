@@ -1,6 +1,6 @@
 # Third-party notices and credits
 
-The [SEAF Factions Attribution License](LICENSE) covers original work only to the extent the author can license it. References to other games, mods, settings and equipment do not grant rights to their code, artwork, sound, trademarks or other material.
+The [CC BY-NC-ND 4.0 license and additional permissions](LICENSE) cover original work only to the extent the author can license it. References to other games, mods, settings and equipment do not grant rights to their code, artwork, sound, trademarks or other material.
 
 ## RimWorld and dependencies
 

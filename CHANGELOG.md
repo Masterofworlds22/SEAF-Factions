@@ -2,6 +2,7 @@
 
 ## 0.3.2
 
+- Updated the license to [CC BY-NC-ND 4.0 with additional permissions](LICENSE) on 1 January 2027. The game files are unchanged.
 - With Combat Extended active, move SEAF infantry armor below Free Earth field armor on the Main research tab. The old position overlapped CE’s basic optoelectronics.
 - Keep the Vanilla layout, research costs, prerequisites and equipment unlocks unchanged. This XML fix retains the 0.3.1 artwork and both 0.3.0.0 assemblies.
 
